@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Qasem Nazari – Fachinformatiker Systemintegration</title>
+<style>
+  :root { --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; --ok:#4ade80; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  .wrap { max-width:820px; margin:0 auto; padding:56px 24px; }
+  h1 { font-size:2.4rem; }
+  .role { color:var(--accent); font-size:1.15rem; margin-top:4px; }
+  .intro { color:var(--muted); margin-top:16px; max-width:620px; }
+  h2 { font-size:1.2rem; margin:48px 0 16px; border-bottom:1px solid #334155; padding-bottom:8px; }
+  .card { background:var(--card); border-radius:12px; padding:18px 20px; margin-bottom:12px; }
+  .card h3 { font-size:1rem; }
+  .card p { color:var(--muted); font-size:.95rem; margin-top:4px; }
+  .badge { display:inline-block; font-size:.75rem; padding:2px 10px; border-radius:999px; margin-left:8px; vertical-align:middle; }
+  .done { background:rgba(74,222,128,.15); color:var(--ok); }
+  .wip { background:rgba(56,189,248,.15); color:var(--accent); }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; }
+  .tag { background:var(--card); padding:6px 12px; border-radius:8px; font-size:.9rem; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  footer { margin-top:56px; color:var(--muted); font-size:.85rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Qasem Nazari</h1>
+    <div class="role">Fachinformatiker für Systemintegration · Azure Cloud</div>
+    <p class="intro">
+      IHK-geprüfter Fachinformatiker aus München mit Fokus auf Microsoft Azure.
+      Ich lerne nicht nur Theorie, sondern baue und dokumentiere echte Labs –
+      von Governance und Kostenkontrolle bis zu Netzwerk und Storage.
+    </p>
+  </header>
+
+  <h2>Zertifizierungen</h2>
+  <div class="card">
+    <h3>Fachinformatiker Systemintegration (IHK) <span class="badge done">bestanden</span></h3>
+    <p>Abschlussprüfung Winter 2025</p>
+  </div>
+  <div class="card">
+    <h3>Microsoft Azure Fundamentals (AZ-900) <span class="badge done">bestanden</span></h3>
+    <p>Oktober 2026</p>
+  </div>
+  <div class="card">
+    <h3>Microsoft Azure Administrator (AZ-104) <span class="badge wip">in Vorbereitung</span></h3>
+    <p>Praxisorientierte Vorbereitung mit eigener Azure-Umgebung</p>
+  </div>
+
+  <h2>Azure Labs</h2>
+  <div class="card">
+    <h3>Lab 1 – Governance: Resource Groups, Tags &amp; Locks</h3>
+    <p>Ressourcengruppen per Azure CLI erstellt, Tagging umgesetzt, CanNotDelete- und ReadOnly-Locks getestet und Ergebnisse im Activity Log nachvollzogen.</p>
+  </div>
+  <div class="card">
+    <h3>Kostenkontrolle mit Azure Budgets</h3>
+    <p>Budget mit Actual- und Forecast-Alerts eingerichtet, um Kosten der Lab-Umgebung zu überwachen.</p>
+  </div>
+  <div class="card">
+    <h3>Diese Website – Azure Static Web Apps</h3>
+    <p>Gehostet auf Azure Static Web Apps mit automatischem Deployment über GitHub Actions (CI/CD).</p>
+  </div>
+
+  <h2>Skills</h2>
+  <div class="tags">
+    <span class="tag">Microsoft Azure</span>
+    <span class="tag">Azure CLI</span>
+    <span class="tag">Entra ID</span>
+    <span class="tag">RBAC &amp; Governance</span>
+    <span class="tag">Cost Management</span>
+    <span class="tag">Linux</span>
+    <span class="tag">Bash</span>
+    <span class="tag">Git &amp; GitHub Actions</span>
+    <span class="tag">Netzwerktechnik</span>
+  </div>
+
+  <h2>Kontakt</h2>
+  <div class="card">
+    <p>
+      GitHub: <a href="https://github.com/DEIN-GITHUB-NAME">github.com/DEIN-GITHUB-NAME</a><br>
+      LinkedIn: <a href="#">DEIN-LINKEDIN-LINK</a>
+    </p>
+  </div>
+
+  <footer>© 2026 Qasem Nazari · Gehostet auf Microsoft Azure</footer>
+</div>
+</body>
+</html>
